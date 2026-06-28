@@ -2,7 +2,7 @@
 
 A small Android telemetry display for the Stark VARG MX 1.2.
 
-> Submitted as part of the Stark Future Senior Mobile Engineer technical assessment. The brief asked for a focused two-hour exercise that reads a static JSON snapshot and renders it. The implementation honors that scope. This README applies the design discipline of a real PR review, framed using the mobile system design approach from Manuel Vicente Vivo's *Mobile System Design Interview*.
+> Submitted as part of the Stark Future Senior Mobile Engineer technical assessment. The brief asked for a focused two-hour exercise that reads a static JSON snapshot and renders it. The implementation honors that scope. This README applies the design discipline of a real PR review.
 
 ## TL;DR
 
@@ -15,7 +15,7 @@ A small Android telemetry display for the Stark VARG MX 1.2.
 
 ## 1. Design Scope & Assumptions
 
-The brief leaves architecture, libraries, and UI design entirely open. The first thirty minutes were spent treating this as a real mobile system design problem before writing a single line of code. The output of that exercise is below, framed as the clarifying questions one would have asked the product owner.
+The brief leaves architecture, libraries, and UI design entirely open. The first thirty minutes were spent on architecture and scoping before writing a single line of code. The output of that exercise is below, framed as the clarifying questions one would have asked the product owner.
 
 ### 1.1 What are we building?
 
@@ -301,7 +301,7 @@ The order in which I would add the next features if this were a real product:
 
 ## 10. Running the project
 
-Open in a current Android Studio (Iguana or newer). Min SDK 26, target SDK 35, JDK 17.
+Open in a current Android Studio (Iguana or newer). Min SDK 26, target SDK 36, JDK 17.
 
 ```
 ./gradlew :app:assembleDebug
